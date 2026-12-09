@@ -1,0 +1,82 @@
+/* MeritSphere — Page patterns: page headers, 12-column form grid, recommendation rows, university details view, legacy hero rules. */
+/* ===== Refinement pass: horizontal form grid, scannable recommendations, details view ===== */
+#app{min-height:100vh;display:flex;flex-direction:column}#app>main{flex:1}
+body{font-size:15px}.pad{padding-top:32px}
+.pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 32px;flex-wrap:wrap;margin-bottom:14px}
+.hp{font-size:clamp(26px,2.6vw,32px)}.h2s{font-size:22px}
+.line{margin:0}.line span{font-size:13.5px}
+.inl{display:flex;gap:28px;font-size:13.5px;color:var(--mut)}.inl b{font:22px var(--ff);font-weight:400;color:var(--ink);margin-right:4px}
+.sl{font-size:13px;font-weight:500;margin-bottom:8px}.sh{font-size:15px;font-weight:700}
+.two{gap:32px}.two>*{min-width:0}
+/* form grid */
+.fc{padding:24px 26px}.fhead{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 24px;flex-wrap:wrap;margin-bottom:20px}.fhead h2{font-size:24px}.fhead .m{margin:0;font-size:13.5px}
+.fg12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;align-items:start}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c12{grid-column:1/-1}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.hs{margin:2px 0 12px;font-size:13px}
+.cbs{display:flex;flex-direction:column;gap:10px;justify-content:flex-end;padding-top:26px}.cbs .cb{margin:0}
+.ql{display:grid;grid-template-columns:22px 1fr;gap:8px;text-align:left;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:11px 0;font:14px var(--ff);cursor:pointer;color:var(--ink)}.ql b{color:var(--wine);font-weight:400}.ql:hover span{text-decoration:underline}
+/* natural page scroll: no trapped regions */
+.stick{position:static}
+@media(min-width:901px) and (min-height:860px){.stick{position:sticky;top:88px}}
+.tabs2{flex-wrap:wrap;overflow:visible}
+/* results summary band */
+.sumband{display:grid;grid-template-columns:1.25fr 1.15fr 1fr 1fr 1fr;background:var(--surf);border:1px solid var(--line);border-radius:10px;margin:20px 0 28px}
+.sumband>div{padding:20px 22px;border-left:1px solid var(--line)}.sumband>div:first-child{border-left:0}
+.sumband .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.sumband .v{font:24px var(--ff);line-height:1.15;margin:6px 0}.sumband .first .v{font-size:44px;color:var(--wine)}.sumband .s{font-size:12.5px;line-height:1.45}
+/* recommendation rows */
+.rlist{display:flex;flex-direction:column;gap:12px}
+.rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"main chance" "stats act";gap:16px 28px;align-items:center;background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:20px 22px;cursor:pointer;transition:border-color .15s}
+.rrow:hover{border-color:var(--ctl)}
+.rr-main{grid-area:main;min-width:0}.rr-chance{grid-area:chance;text-align:center;min-width:130px}.rr-stats{grid-area:stats}.rr-act{grid-area:act}
+.rrow h3{font:21px/1.2 var(--ff);margin:0 0 2px}.rrow h3 a{text-decoration:none;color:var(--ink)}.rrow h3 a:hover{color:var(--wine)}
+.rr-gap{font-size:13px;margin-top:4px}.rr-id{display:flex;gap:12px;align-items:center}
+.pct{font:40px/1 var(--ff);color:var(--wine)}.pl{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin:5px 0 8px}
+.rr-stats{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px 36px;border-top:1px dashed var(--line);padding-top:14px}
+.l{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}.rr-stats .v{font:22px var(--ff);line-height:1.2;margin-top:2px}
+.rr-act{display:flex;align-items:center;justify-content:flex-end;gap:14px;border-top:1px dashed var(--line);padding-top:14px;align-self:stretch}
+.logo{width:44px;height:44px;border:1px solid var(--line);background:var(--oat);border-radius:8px;display:flex;align-items:center;justify-content:center;font:15px var(--ff);flex:none}
+.cmpl{font-size:13px;color:var(--mut);margin:0;gap:8px;align-items:center}.cmpl input{margin:0}
+.rlist.gridv{display:grid;grid-template-columns:1fr 1fr}
+.railc{padding:22px}.railc .cb{margin:7px 0}
+/* university details */
+.back{display:inline-block;margin-bottom:16px;font-size:14px;color:var(--mut);text-decoration:none}.back:hover{color:var(--ink);text-decoration:underline}
+.uhead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap}.uchance{text-align:center;min-width:150px}.uchance .pct{font-size:56px}
+.ustats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surf);border:1px solid var(--line);border-radius:10px;margin:22px 0 28px}
+.ustats>div{padding:16px 22px;border-left:1px solid var(--line)}.ustats>div:first-child{border-left:0}.ustats .v{font:26px var(--ff);line-height:1.2;margin-top:4px}
+.acc3{border-top:1px solid var(--line);padding:0}.acc3:first-child{border-top:0}
+.acc3>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;cursor:pointer;font:20px var(--ff);list-style:none}.acc3>summary::-webkit-details-marker{display:none}
+.acc3>summary::after{content:"";width:8px;height:8px;border-right:1.8px solid var(--ink);border-bottom:1.8px solid var(--ink);transform:rotate(45deg);margin-right:4px;flex:none;transition:transform .15s}
+.acc3[open]>summary::after{transform:rotate(-135deg)}.acc3>div{padding-bottom:14px}
+.acc3 .kv{align-items:flex-start;gap:24px}.acc3 .kv b{text-align:right;font-weight:500;max-width:60%}
+.stack{display:flex;flex-direction:column;gap:10px}
+.g2c{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media(max-width:1000px){.sumband{grid-template-columns:1fr 1fr}.sumband>div{border-top:1px solid var(--line)}.sumband>div:nth-child(-n+2){border-top:0}.sumband>div:nth-child(odd){border-left:0}.ustats{grid-template-columns:1fr 1fr}.ustats>div:nth-child(odd){border-left:0}.ustats>div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:900px){.c3,.c4,.c5,.c6,.c7{grid-column:1/-1}.g2c,.rlist.gridv{grid-template-columns:1fr}.cbs{padding-top:0}}
+@media(max-width:600px){.fc{padding:20px 18px}.rrow{grid-template-columns:1fr;grid-template-areas:"main" "chance" "stats" "act";padding:18px}.rr-chance{text-align:left;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.pl{margin:0}.rr-act{justify-content:space-between;flex-wrap:wrap}.sumband,.ustats{grid-template-columns:1fr}.sumband>div,.ustats>div{border-left:0;border-top:1px solid var(--line)}.sumband>div:first-child,.ustats>div:first-child{border-top:0}.uchance{text-align:left}.fg2{grid-template-columns:1fr 1fr}.inl{flex-wrap:wrap;gap:18px}}
+.rr-stats{display:flex;gap:12px 36px;flex-wrap:wrap;align-items:flex-start}
+
+/* ===== Merit page (Admission Navigator) refinement ===== */
+.hero4{grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;margin:0 0 36px}
+.hero4 h1{font-size:clamp(28px,3.1vw,40px);line-height:1.15;max-width:14em;margin:0 0 16px}
+.hero4 .sub{font-size:16.5px;max-width:30em}
+.h4-fig{position:relative;margin:0;background:var(--oat);border-radius:10px;min-height:300px}
+.h4-fig img{height:320px;border-radius:10px}
+.h4-fig figcaption{position:absolute;right:10px;bottom:8px;margin:0;font-size:10.5px;color:var(--surf);background:rgba(41,35,33,.45);padding:2px 8px;border-radius:4px}
+.two.nav2{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px}
+.trow{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:end}
+.big2{font:52px/1 var(--ff);color:var(--wine);margin-top:2px}
+.trow .kv{font-size:14px;padding:6px 0}
+.mini4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.mini4 b{display:block;font:26px var(--ff);font-weight:400;line-height:1.1}.mini4 span{font-size:12px;color:var(--mut);line-height:1.3;display:block;margin-top:2px}
+@media(max-width:1000px){.two.nav2{grid-template-columns:1fr}}
+@media(max-width:900px){.hero4{grid-template-columns:1fr;gap:28px}.h4-fig,.h4-fig img{min-height:260px;height:260px}}
+@media(max-width:600px){.mini4{grid-template-columns:1fr 1fr}.trow{grid-template-columns:1fr}.big2{font-size:46px}}
+
+/* ===== Smart Check screen ===== */
+.hero4{margin:16px 0 0}
+.fa{display:flex;justify-content:flex-end;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.btn.lg{min-height:50px;padding:0 30px;font-size:16px}
+.gl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding-top:10px}
+.fc .fg12{row-gap:22px}
+@media(max-width:600px){.fa .btn{width:100%}}

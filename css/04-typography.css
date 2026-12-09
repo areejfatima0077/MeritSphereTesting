@@ -1,0 +1,36 @@
+/* MeritSphere — Typography system: one family (Inter), one type scale, consistent text colours. */
+/* =========================================================
+   Typography system — one family (Inter), one scale
+   h1 34 / h2 20 / h3 17 / subhead 15 / label 13 / body 15 / small 13
+   ========================================================= */
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--ff);font-size:15px;line-height:1.55;color:var(--ink);font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:var(--ff)}
+h1,.hp,.hero4 h1{font:600 clamp(28px,2.8vw,34px)/1.2 var(--ff);letter-spacing:-.025em;color:var(--ink);margin-left:0;margin-right:0}
+h2,.h2s,.fhead h2,.acc3>summary,.accl>summary{font:600 20px/1.25 var(--ff);letter-spacing:-.015em;color:var(--ink)}
+h3,.rrow h3,.pc h3,.prog h3{font:600 17px/1.3 var(--ff);letter-spacing:-.01em;color:var(--ink)}
+.rrow h3 a{color:var(--ink)}
+.sh,h4,h5{font:600 15px/1.4 var(--ff);letter-spacing:-.005em;color:var(--ink)}
+label,.sl{font:500 13px/1.35 var(--ff);color:var(--ink);margin-bottom:6px;display:block}
+label b{font-weight:600}
+.m{color:var(--mut)}
+.eb,.gh,.step,.sumband .k{font:600 11.5px/1.3 var(--ff);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.eb{color:var(--mut)}
+.brand,.logo{font:600 20px/1 var(--ff);letter-spacing:-.025em;color:var(--ink)}
+.logo.badge,.rr-id .logo{font:600 13px var(--ff)}
+.top nav a{font:500 14px var(--ff);color:var(--ink)}
+.btn{font:500 14.5px/1 var(--ff);letter-spacing:-.005em}.btn.sm{font-size:13.5px}.btn.lg{font-size:15px;min-height:50px;padding:0 30px}
+.fit{font:600 12px/1.4 var(--ff)}
+/* numbers: same weight everywhere, wine only for the key results */
+.pct{font:600 30px/1 var(--ff);letter-spacing:-.03em;color:var(--wine)}
+.uchance .pct{font-size:40px}
+.big,.big2{font:600 44px/1 var(--ff);letter-spacing:-.035em;color:var(--wine)}
+.rr-stats .v,.ustats .v,.sumband .v,.mini4 b,.stats b,.inl b,.pgrid .v,.pc-stats .v{font:600 20px/1.2 var(--ff);letter-spacing:-.02em;color:var(--ink)}
+.sumband .v{margin:6px 0 4px}
+.l,.rr-stats .l,.ustats .l,.pl{font:500 11px/1.3 var(--ff);letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.pl{margin:6px 0 8px}
+thead th{font:600 15px/1.3 var(--ff);color:var(--ink)}
+.kv span{color:var(--mut)}.kv b{color:var(--ink);font-weight:600}
+.tabs2 button{font:500 14px var(--ff)}.tabs2 button[aria-pressed=true]{font-weight:600}
+.ql{font:400 14px/1.4 var(--ff)}.ql b{color:var(--wine);font-weight:600}
+.back{font-size:13.5px}

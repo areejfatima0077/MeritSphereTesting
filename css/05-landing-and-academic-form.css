@@ -1,0 +1,60 @@
+/* MeritSphere — Landing hero composition and the Academic Details workspace (grid, controls, results summary helpers). */
+/* =========================================================
+   Landing — one balanced composition
+   ========================================================= */
+#app>main:has(.landing){display:flex;align-items:center}
+#app>main:has(.landing)>.wrap{width:100%}
+.hero4.landing{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:72px;align-items:center;margin:0;padding:8px 0}
+.hero4 h1{margin:0 0 18px;max-width:13em}
+.hero4 .sub{font-size:16px;line-height:1.65;color:var(--mut);max-width:31em;margin:0}
+.hero4 .row{margin-top:32px}
+.h4-fig{min-height:0;background:var(--oat);border-radius:12px}
+.h4-fig img{height:clamp(300px,46vh,440px);width:100%;object-fit:cover;border-radius:12px;display:block}
+.h4-card{left:-36px;bottom:36px;width:280px;padding:16px 18px;font-size:13.5px;border-radius:10px}
+.h4-card b{font:600 14.5px/1.35 var(--ff);color:var(--ink)}
+.h4-card .m{font-size:13px;line-height:1.5}
+
+/* =========================================================
+   Academic details — one dedicated, grid-aligned workspace
+   ========================================================= */
+.wk{padding:30px 34px;background:var(--surf)}
+.wk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;row-gap:24px;align-items:start}
+.gc1{grid-column:1}.gc2{grid-column:2}.gr1{grid-row:1}.gr2{grid-row:2}.gr3{grid-row:3}.gr4{grid-row:4}
+.gh{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.wk-grid .gh{margin-bottom:-4px}
+.wk .fg2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wk input[type=text],.wk input[type=number],.wk select{min-height:44px;height:44px;background:var(--bg);border:1px solid #CDBFB0;border-radius:8px;padding:0 14px;font:400 14.5px var(--ff);color:var(--ink)}
+.wk input[type=text]:focus,.wk input[type=number]:focus,.wk select:focus{background:var(--surf);border-color:var(--ink)}
+.wk input::placeholder{color:#8A7E77}
+.wk .seg{gap:8px}
+.wk .seg button{min-height:36px;padding:0 14px;font:500 13px var(--ff);border-radius:8px;background:var(--surf);border:1px solid #CDBFB0;color:var(--ink)}
+.wk .seg button[aria-pressed=true]{background:var(--oat);border-color:var(--wine);color:var(--wine);font-weight:600}
+.wk .seg button:hover{background:var(--oat)}
+.gc2.end{align-self:end}.sbox{height:44px;display:flex;align-items:center}
+.wk .sbox input[type=range]{width:100%}
+.wk-loc{display:grid;grid-template-columns:1.35fr 1fr 1.15fr;gap:20px}
+.wk-loc .btn{height:44px;min-height:44px;padding:0 16px;font-size:13.5px}
+.wk-cbs{display:flex;gap:32px;flex-wrap:wrap;margin-top:20px}
+.wk-cbs .cb{margin:0;font-size:14px}
+.fa{display:flex;justify-content:flex-end;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+
+/* =========================================================
+   Results — compact, scannable
+   ========================================================= */
+.sumband{grid-template-columns:repeat(4,1fr);margin:18px 0 24px}
+.sumband>div{padding:14px 18px}.sumband .s{font-size:12.5px;line-height:1.45}
+.rlist{gap:10px}
+.rrow{padding:16px 20px;gap:12px 24px;border-radius:10px}
+.rrow h3{margin:0 0 2px}.rr-gap{font-size:13px;margin-top:3px}
+.rr-stats{padding-top:12px;gap:8px 28px}.rr-act{padding-top:12px}
+.rr-chance{min-width:112px}
+.card{border-radius:12px}
+.mini4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-top:1px solid var(--line);padding-top:12px}.mini4 span{font-size:12px;color:var(--mut);display:block;margin-top:2px}
+.pagehead{margin-bottom:12px}
+@media(max-width:1000px){.sumband{grid-template-columns:1fr 1fr}.wk-loc{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero4.landing{grid-template-columns:1fr;gap:32px}.h4-fig img{height:260px}.h4-card{position:relative;left:0;bottom:0;width:auto;margin:-36px 14px 0}
+ .wk{padding:22px 20px}.wk-grid{grid-template-columns:1fr;row-gap:20px}.wk-grid>*{grid-column:1!important;grid-row:auto!important}.gc2.end{align-self:start}
+ #app>main:has(.landing){display:block}}
+@media(max-width:600px){.wk-loc{grid-template-columns:1fr}.fa .btn{width:100%}.mini4{grid-template-columns:1fr 1fr}.pct{font-size:26px}}
+
+footer a.brand{display:flex;gap:10px;padding:0}
